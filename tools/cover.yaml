@@ -1,0 +1,18 @@
+# 표지 설정 — 수정 후 python tools/build_cover.py
+vol: 9
+series: AI 시대 일잘러 9부작
+title: "AI 에이전트에게|*일 맡기기*"
+title_size: 100
+primary: emerald
+secondary: amber
+icons: ["📞", "🗓️", "🔒"]
+keywords: [에이전트, 전화·예약, 승인, 개인정보, 안전하게, 첫걸음]
+author: ""
+
+style: fun
+bg: "#E9FBF1"
+hook: "대신 해 주는 AI, 안전하게!"
+hero: "📞"
+bubble: "맡기기 전에|승인부터!"
+stickers: ["🗓️", "🛒", "🔒", "🤖"]
+burst: "피클로|첫걸음"
