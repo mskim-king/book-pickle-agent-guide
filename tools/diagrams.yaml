@@ -209,3 +209,129 @@ diagrams:
       - { icon: "🗂️", title: 업무 도우미형, desc: "*문서·메일·*\n*일정 정리*", ex: "다른 책 참고", color: amber }
       - { icon: "⌨️", title: 개발 도구형, desc: "*코드·파일을*\n*직접 다룸*", ex: "바이브코딩 책", color: cyan }
     note: "유형마다 *닿는 정보*와 *위험*이 달라서 점검 항목도 달라집니다"
+
+  # ───────────── 02장 피클로 시작하기 ─────────────
+  - file: p02-1-comic-what.png
+    kicker: 02-1 · 피클은 어떤 앱인가
+    layout: comic
+    columns: 2
+    title: "설치 전에 *누가 만든 앱*인지부터 — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: emerald
+      scene: 🔍 📱
+      bubbles:
+      - {who: 🐣, side: left, text: '*피클*이라는 앱이 요즘 화제래요. 바로 깔까요?'}
+      caption: 화제의 앱
+    - color: amber
+      scene: 🏷️ 🏢
+      bubbles:
+      - {who: 🦊, side: right, text: '먼저 *제공자 이름*부터 봐. 비슷한 이름이 많아.'}
+      caption: 제공자 확인
+    - color: red
+      scene: 🔗 🚫
+      bubbles:
+      - {who: 🦊, side: right, text: '*카드·인증번호*를 묻는 초대 링크는 열지 마.'}
+      caption: 수상한 링크
+    - color: cyan
+      scene: 📲 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*앱 스토어*에서 직접 찾아 설치할게요!'}
+      caption: 스토어에서 설치
+
+  - file: p02-1-cards-facts.png
+    kicker: 02-1 · 앱 스토어 페이지에서 확인한 것
+    layout: cards
+    columns: 3
+    title: "공식 상품 페이지가 *밝힌 것* (2026-12-21)"
+    subtitle: 앱 스토어(한국) 표기 기준
+    cards:
+      - { icon: "🏢", title: 제공자, desc: "*Pickle, Inc.*\n(상품 페이지 표기)", ex: "이름 확인", color: emerald }
+      - { icon: "📱", title: 플랫폼, desc: "*iPhone 전용* 표기\n*iOS 18.0 이상*", ex: "안드로이드는 못 확인", color: amber }
+      - { icon: "🔞", title: 연령·언어, desc: "*15+* 등급\n*한국어 포함 5개 언어*", ex: "상품 페이지", color: cyan }
+      - { icon: "🎟️", title: 요금 형태, desc: "*무료 + 앱 내 구입*\n(한도 초기화 티켓)", ex: "가격은 스토어에서", color: pink }
+      - { icon: "📜", title: 약관·처리방침, desc: "*링크는 있으나*\n*본문은 못 읽음*", ex: "앱에서 직접 읽기", color: purple }
+      - { icon: "⚠️", title: 면책, desc: "*부정확·예상 밖*\n*작업 가능*", ex: "직접 확인", color: red }
+    note: "*플랫폼·가입 방식*은 바뀔 수 있어 앱 스토어 최신 표기를 우선합니다"
+
+  - file: p02-2-comic-first10.png
+    kicker: 02-2 · 첫 10분
+    layout: comic
+    columns: 2
+    title: "*하루에 하나씩* 연결해요 — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🔌 🔌 🔌
+      bubbles:
+      - {who: 🐣, side: left, text: '메일·카톡·캘린더, *전부 한 번에* 연결할래요!'}
+      caption: 욕심
+    - color: red
+      scene: 🛑 😰
+      bubbles:
+      - {who: 🦊, side: right, text: '*닿는 정보*가 한꺼번에 늘어. 한도도 빨리 닳는다는 후기가 있어.'}
+      caption: 위험
+    - color: emerald
+      scene: 1️⃣ 🗓️
+      bubbles:
+      - {who: 🦊, side: right, text: '*꼭 필요한 하나*부터. 캘린더 같은 거.'}
+      caption: 하나씩
+    - color: cyan
+      scene: 🔍 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '첫 요청은 *조사*만! 해 보고 *늘릴게요*.'}
+      caption: 조사부터
+
+  - file: p02-2-cards-permissions.png
+    kicker: 02-2 · 선택 권한 일곱 가지
+    layout: cards
+    columns: 3
+    title: "권한은 *필요할 때* 하나씩 허용해요"
+    subtitle: 앱이 안내한 *선택 권한* (허용하지 않아도 앱은 쓸 수 있음)
+    cards:
+      - { icon: "🎤", title: 마이크, desc: "*음성 메시지·*\n*통화*에 필요", ex: "필요할 때만", color: emerald }
+      - { icon: "🔔", title: 알림, desc: "*진행·완료·*\n*제안* 알림", ex: "승인 알림 확인용", color: amber }
+      - { icon: "📷", title: 카메라, desc: "*사진·영상*으로\n대화할 때", ex: "나중에", color: cyan }
+      - { icon: "🖼️", title: 사진·동영상, desc: "*대화에 사진을*\n*공유*할 때", ex: "나중에", color: pink }
+      - { icon: "📍", title: 위치, desc: "*현재 위치 기반*\n제안", ex: "정확한 위치 주의", color: red }
+      - { icon: "👥", title: 연락처, desc: "*친구 찾기·*\n*연락처 연결*", ex: "가장 신중하게", color: purple }
+      - { icon: "🗓️", title: 캘린더, desc: "*일정 보기·*\n*추가*", ex: "첫 연결 후보", color: blue }
+    note: "*허용하지 않으면 일부 기능이 제한*될 수 있다고 앱 스토어 페이지가 안내합니다"
+
+  - file: p02-3-comic-three-steps.png
+    kicker: 02-3 · 조사 → 문의 → 확정
+    layout: comic
+    columns: 2
+    title: "*세 걸음*으로 천천히 — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: emerald
+      scene: 🔍 📋
+      bubbles:
+      - {who: 🐣, side: left, text: '1단계, *후보 3곳 비교*만 시켰어요.'}
+      caption: 조사
+    - color: amber
+      scene: 📞 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '2단계, *자리가 있는지만* 물어보게 했어요.'}
+      caption: 문의
+    - color: red
+      scene: ✋ 🧾
+      bubbles:
+      - {who: 🦊, side: right, text: '3단계, *승인 화면*을 읽고 *내가* 확정해.'}
+      caption: 확정
+    - color: cyan
+      scene: 📆 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '끝나고 *예약 내역*도 직접 봤어요!'}
+      caption: 다시 확인
+
+  - file: p02-3-flow-steps.png
+    kicker: 02-3 · 맡기는 세 단계
+    layout: flow
+    title: "*조사 → 문의 → 확정* 순서로 맡깁니다"
+    subtitle: 단계가 올라갈수록 *되돌리기 어렵고 정보가 더 갑니다*
+    steps:
+      - { icon: "🔍", title: 1 조사, desc: "*후보·정보*만\n알아보기", color: emerald, ex: "되돌릴 일 없음" }
+      - { icon: "📞", title: 2 문의, desc: "*묻기만* 하고\n*확정은 안 함*", color: amber, ex: "내 번호 전달 주의" }
+      - { icon: "✅", title: 3 확정, desc: "*승인 화면*을 읽고\n*내가 승인*", color: red, ex: "금액·날짜·취소 조건" }
