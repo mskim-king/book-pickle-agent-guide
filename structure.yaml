@@ -36,6 +36,7 @@ chapters:
     pages:
       - { slug: promise, title: "이 책의 약속과 구성: 맡기는 법, 피클 첫 실습, 개인정보", tags: [안내] }
       - { slug: readers, title: "독자 안내: 읽는 순서와 확인 표시 보는 법", tags: [안내] }
+      - { slug: quick, title: "3분 만에 해 보기: 설치부터 첫 조사 요청까지", tags: [시작, 안내] }
 
   - id: "01"
     slug: understand
@@ -76,6 +77,15 @@ chapters:
       - { slug: guide, title: "개인정보 보호 종합 가이드: 연결 최소화·넣지 말 정보·되돌리기", tags: [개인정보, 안전] }
       - { slug: incident, title: "사고가 났을 때: 잘못 건 전화·원치 않은 주문·잘못 연결한 정보", tags: [안전, 대처] }
       - { slug: faq, title: "많이 묻는 질문(FAQ): 한도·가입·개인정보", tags: [FAQ] }
+
+  - id: "05"
+    slug: qna
+    title: "검색해서 오신 분께: 많이 묻는 세 가지"
+    summary: 피클이 안전한지, 개인정보를 맡겨도 되는지, 대신 전화하면 상대가 AI인 줄 아는지를 확인한 것과 확인하지 못한 것으로 나눠 답합니다.
+    pages:
+      - { slug: safe, title: "피클 AI, 안전한가요?: 확인한 것과 확인하지 못한 것", tags: [FAQ, 안전] }
+      - { slug: privacy, title: "피클에 개인정보를 맡겨도 되나요?: 닿는 정보와 지키는 법", tags: [FAQ, 개인정보] }
+      - { slug: caller, title: "피클이 대신 전화하면 상대방은 AI인 줄 아나요?", tags: [FAQ, 전화] }
 
   - id: "90"
     slug: appendix
