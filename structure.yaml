@@ -102,6 +102,16 @@ chapters:
       - { slug: quote, title: "견적·가격 문의 전화 여러 곳에 돌리기", tags: [사례] }
       - { slug: family, title: "부모님·가족 대신 맡기기: 타인 정보와 동의", tags: [사례] }
 
+  - id: "07"
+    slug: keep
+    title: 오래 쓰기와 문제 해결
+    summary: 요청을 고쳐 쓰는 법, 잘 안 되는 일의 대처, 맡긴 기록 남기기, 회사에서 쓰기 전에 물을 것을 정리합니다.
+    pages:
+      - { slug: refine, title: "요청을 고쳐 가며 쓰는 법", tags: [운영] }
+      - { slug: fails, title: "잘 안 되는 일 모음", tags: [운영] }
+      - { slug: log, title: "맡긴 기록 남기기: 사례 일지", tags: [운영] }
+      - { slug: company, title: "회사에서 쓰기 전에 물을 것", tags: [운영] }
+
   - id: "90"
     slug: appendix
     title: 부록
