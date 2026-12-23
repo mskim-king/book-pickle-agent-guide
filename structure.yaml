@@ -49,6 +49,7 @@ chapters:
       - { slug: request, title: "잘 맡기는 5단 요청 틀: 목표·범위·하지 말 것·승인 지점·보고", tags: [요청] }
       - { slug: approve, title: "승인과 검증 습관: 승인 화면 읽기와 결과 다시 확인하기", tags: [안전] }
       - { slug: choose, title: "에이전트 고르는 기준과 대안 비교", tags: [선택, 비교] }
+      - { slug: precheck, title: "맡기기 전 한 장 점검", tags: [점검, 요약] }
 
   - id: "02"
     slug: pickle
@@ -69,6 +70,7 @@ chapters:
       - { slug: shopping, title: "쇼핑·주문·배송 조회·취소", tags: [피클, 쇼핑] }
       - { slug: schedule, title: "약속 잡기와 일정 관리", tags: [피클, 일정] }
       - { slug: multi, title: "여러 에이전트를 함께 쓰기: 역할 나누기", tags: [에이전트, 조합] }
+      - { slug: find-case, title: "사례 찾아가기: 기능에서 상황으로", tags: [안내, 사례] }
 
   - id: "04"
     slug: privacy
@@ -78,6 +80,7 @@ chapters:
       - { slug: guide, title: "개인정보 보호 종합 가이드: 연결 최소화·넣지 말 정보·되돌리기", tags: [개인정보, 안전] }
       - { slug: incident, title: "사고가 났을 때: 잘못 건 전화·원치 않은 주문·잘못 연결한 정보", tags: [안전, 대처] }
       - { slug: faq, title: "많이 묻는 질문(FAQ): 한도·가입·개인정보", tags: [FAQ] }
+      - { slug: others, title: "타인 정보와 대리 맡기기 주의", tags: [개인정보, 타인정보, 가족] }
 
   - id: "05"
     slug: qna
@@ -120,4 +123,7 @@ chapters:
       - { slug: phrases, title: "A. 요청 문장 모음", tags: [부록, 요청] }
       - { slug: checklist, title: "B. 에이전트 맡기기 체크리스트: 맡기기 전·승인할 때·끝난 뒤", tags: [부록, 점검] }
       - { slug: glossary, title: "C. 용어집", tags: [부록] }
+      - { slug: cards, title: "D. 사례별 요청 카드", tags: [부록, 요청] }
+      - { slug: unknowns, title: "E. ❓ 확인하지 못한 것 모음", tags: [부록, 확인] }
+      - { slug: updates, title: "F. 갱신 노트", tags: [부록, 갱신] }
 

@@ -1469,3 +1469,206 @@ diagrams:
       - { icon: "📜", title: 답 받기, desc: "*허용 범위*\n확인", color: cyan, ex: "2단계" }
       - { icon: "🔒", title: 범위 안에서, desc: "*개인 계정*으로\n시작", color: emerald, ex: "3단계" }
       - { icon: "📢", title: 공유, desc: "*팀과*\n절차 공유", color: purple, ex: "4단계" }
+
+  # ───────────── 보강 쪽 ─────────────
+
+  - file: p01-6-comic-precheck.png
+    kicker: 01-6 · 맡기기 전 한 장 점검
+    layout: comic
+    columns: 2
+    title: "*맡기기 전 한 장 점검* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: ⏱️ ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '맡기기 전에 *뭘 확인*해야 하죠?'}
+      caption: 질문
+    - color: cyan
+      scene: 5️⃣ ☑️
+      bubbles:
+      - {who: 🦊, side: right, text: '*다섯 가지*만 *1분*에 확인해.'}
+      caption: 점검
+    - color: red
+      scene: 🚫 ✋
+      bubbles:
+      - {who: 🦊, side: right, text: '하나라도 *아니오*면 *맡기지 마*.'}
+      caption: 중단
+    - color: emerald
+      scene: ✅ 📓
+      bubbles:
+      - {who: 🐣, side: left, text: '*메모*에 저장해 둘게요!'}
+      caption: 저장
+
+  - file: p01-6-flow-precheck.png
+    kicker: 01-6 · 순서
+    layout: flow
+    title: "*맡기기 전 한 장 점검* 순서"
+    subtitle: 저자 제안입니다 (가상의 예)
+    steps:
+      - { icon: "🏷️", title: 칸 확인, desc: "*🟢🟡🔴*", color: emerald, ex: "1단계" }
+      - { icon: "📝", title: 5칸 채우기, desc: "*빈칸 없이*", color: amber, ex: "2단계" }
+      - { icon: "✋", title: 승인 지점, desc: "*확정 앞*", color: red, ex: "3단계" }
+      - { icon: "🔒", title: 개인정보·되돌리기, desc: "*넣지 말 것*", color: cyan, ex: "4단계" }
+
+  - file: p03-6-comic-find-case.png
+    kicker: 03-6 · 사례 찾아가기
+    layout: comic
+    columns: 2
+    title: "*사례 찾아가기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧭 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '기능은 알겠는데 *내 상황*은 어디 있죠?'}
+      caption: 질문
+    - color: cyan
+      scene: 🗺️ 📋
+      bubbles:
+      - {who: 🦊, side: right, text: '*기능 ↔ 상황* 지도를 보면 돼.'}
+      caption: 지도
+    - color: emerald
+      scene: 📖 🔗
+      bubbles:
+      - {who: 🦊, side: right, text: '*사례*에서 *요청문*을 복사해 고쳐 써.'}
+      caption: 활용
+    - color: red
+      scene: 📓 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '끝나면 *일지*에 적을게요!'}
+      caption: 기록
+
+  - file: p03-6-flow-find-case.png
+    kicker: 03-6 · 순서
+    layout: flow
+    title: "*사례 찾아가기* 순서"
+    subtitle: 저자 제안입니다 (가상의 예)
+    steps:
+      - { icon: "🧩", title: 기능 읽기, desc: "*03장*에서 원리", color: emerald, ex: "1단계" }
+      - { icon: "🗺️", title: 사례 찾기, desc: "*06장*에서 상황", color: cyan, ex: "2단계" }
+      - { icon: "✏️", title: 요청문 고치기, desc: "*내 상황*에 맞게", color: amber, ex: "3단계" }
+      - { icon: "📓", title: 기록, desc: "*07-3* 일지", color: purple, ex: "4단계" }
+
+  - file: p04-4-comic-others.png
+    kicker: 04-4 · 타인 정보와 대리 맡기기 주의
+    layout: comic
+    columns: 2
+    title: "*타인 정보와 대리 맡기기 주의* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 👵 🏥
+      bubbles:
+      - {who: 🐣, side: left, text: '부모님 대신 *접수*해도 되나요?'}
+      caption: 질문
+    - color: cyan
+      scene: 🤝 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '먼저 *알리고 동의*를 받아.'}
+      caption: 동의
+    - color: red
+      scene: 🩺 ✋
+      bubbles:
+      - {who: 🦊, side: right, text: '*건강·신분 정보*는 *본인이 직접*.'}
+      caption: 직접
+    - color: emerald
+      scene: 📖 ❓
+      bubbles:
+      - {who: 🐣, side: left, text: '*법령*은 확인 전이라 *단정하지 않을게요*.'}
+      caption: 한계
+
+  - file: p04-4-flow-others.png
+    kicker: 04-4 · 순서
+    layout: flow
+    title: "*타인 정보와 대리 맡기기 주의* 순서"
+    subtitle: 저자 제안입니다 (가상의 예)
+    steps:
+      - { icon: "🔍", title: 타인 정보 단계 찾기, desc: "*필요한 단계*만", color: emerald, ex: "1단계" }
+      - { icon: "🤝", title: 동의 받기, desc: "*알리고*", color: amber, ex: "2단계" }
+      - { icon: "✂️", title: 최소만, desc: "*필요한 만큼*", color: cyan, ex: "3단계" }
+      - { icon: "🧍", title: 본인 직접, desc: "*건강·신분*", color: red, ex: "4단계" }
+
+  - file: p90-4-comic-cards.png
+    kicker: 90-4 · D. 사례별 요청 카드
+    layout: comic
+    columns: 2
+    title: "*D. 사례별 요청 카드* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📋 🔁
+      bubbles:
+      - {who: 🐣, side: left, text: '요청문을 매번 *새로 쓰기*는 번거로워요.'}
+      caption: 불편
+    - color: cyan
+      scene: 📑 ✂️
+      bubbles:
+      - {who: 🦊, side: right, text: '*카드를 복사*해 *값만* 바꿔.'}
+      caption: 복사
+    - color: red
+      scene: 🚫 🗑️
+      bubbles:
+      - {who: 🦊, side: right, text: '*승인 지점*과 *하지 말 것*은 *지우지 마*.'}
+      caption: 유지
+    - color: emerald
+      scene: ✅ 🟢
+      bubbles:
+      - {who: 🐣, side: left, text: '*조사 단계*부터 맡길게요!'}
+      caption: 시작
+
+  - file: p90-5-comic-unknowns.png
+    kicker: 90-5 · E. ❓ 확인하지 못한 것 모음
+    layout: comic
+    columns: 2
+    title: "*E. ❓ 확인하지 못한 것 모음* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: ❓ 📚
+      bubbles:
+      - {who: 🐣, side: left, text: '확인 못 한 게 *어디* 있었죠?'}
+      caption: 질문
+    - color: cyan
+      scene: 📋 🗂️
+      bubbles:
+      - {who: 🦊, side: right, text: '*한 표*에 모아 뒀어.'}
+      caption: 모음
+    - color: red
+      scene: 🔍 ✋
+      bubbles:
+      - {who: 🦊, side: right, text: '*직접 확인*하기 전엔 *단정하지 마*.'}
+      caption: 주의
+    - color: emerald
+      scene: ✍️ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*확인한 날짜*를 *적어* 둘게요.'}
+      caption: 기록
+
+  - file: p90-6-comic-updates.png
+    kicker: 90-6 · F. 갱신 노트
+    layout: comic
+    columns: 2
+    title: "*F. 갱신 노트* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📱 🔄
+      bubbles:
+      - {who: 🐣, side: left, text: '앱이 *업데이트*됐대요. 책은요?'}
+      caption: 질문
+    - color: cyan
+      scene: 📅 ✅
+      bubbles:
+      - {who: 🦊, side: right, text: '*확인 날짜*를 보고 *바뀐 곳*만 고쳐.'}
+      caption: 확인
+    - color: red
+      scene: ⚠️ 📝
+      bubbles:
+      - {who: 🦊, side: right, text: '*숫자*는 *책에 안 써* 두는 게 안전해.'}
+      caption: 주의
+    - color: emerald
+      scene: 🔁 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*분기마다* 점검할게요!'}
+      caption: 주기
