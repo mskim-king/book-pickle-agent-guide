@@ -997,3 +997,317 @@ diagrams:
       - { icon: "🎯", title: 목적 한 줄, desc: "*왜 거는지*\n*요청에 적기*", ex: "영업시간 문의", color: amber }
       - { icon: "🧪", title: 묻기만 시험, desc: "*예약·본인확인*\n*없는 통화*", ex: "실시간 확인", color: cyan }
     note: "*본인 확인·민감한 내용*이 오갈 통화는 직접 합니다"
+
+  # ───────────── 06장 사례별 활용 ─────────────
+
+  - file: p06-1-comic-hospital.png
+    kicker: 06-1 · 병원·미용실 예약 잡기
+    layout: comic
+    columns: 2
+    title: "*병원·미용실 예약 잡기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: emerald
+      scene: 🏥 🔍
+      bubbles:
+      - {who: 🐣, side: left, text: '점심시간에 갈 *내과*를 찾고 싶어요.'}
+      caption: 후보
+    - color: amber
+      scene: 📞 🕐
+      bubbles:
+      - {who: 🦊, side: right, text: '*자리가 있는지*만 묻게 해.'}
+      caption: 문의
+    - color: red
+      scene: 🚫 🩺
+      bubbles:
+      - {who: 🦊, side: right, text: '*증상*은 요청에 쓰지 마. *직접* 말해.'}
+      caption: 건강 정보
+    - color: cyan
+      scene: ✋ ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*승인 화면*을 읽고 확정할게요.'}
+      caption: 확정
+
+  - file: p06-1-flow-hospital.png
+    kicker: 06-1 · 진행 순서
+    layout: flow
+    title: "*병원·미용실 예약 잡기* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "🔍", title: 후보 조사, desc: "*병원 3곳*의\n시간·접수 방식", color: emerald, ex: "🟢" }
+      - { icon: "📞", title: 자리 문의, desc: "*예약 없이*\n시간만 확인", color: amber, ex: "🟢~🟡" }
+      - { icon: "✋", title: 승인, desc: "*날짜·장소*\n읽고 승인", color: red, ex: "🟡" }
+      - { icon: "📝", title: 기록, desc: "*확인 문자*와\n캘린더에 적기", color: cyan, ex: "끝난 뒤" }
+
+  - file: p06-2-comic-restaurant.png
+    kicker: 06-2 · 식당·모임 장소 예약과 인원 조율
+    layout: comic
+    columns: 2
+    title: "*식당·모임 장소 예약과 인원 조율* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 👥 6️⃣
+      bubbles:
+      - {who: 🐣, side: left, text: '금요일 저녁에 *6명*이 모여요.'}
+      caption: 상황
+    - color: emerald
+      scene: 🍽️ 🔍
+      bubbles:
+      - {who: 🦊, side: right, text: '먼저 *후보 3곳*만 맡겨 봐.'}
+      caption: 조사
+    - color: red
+      scene: ⏳ ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '*인원이 확정*되기 전엔 예약하지 마.'}
+      caption: 주의
+    - color: cyan
+      scene: ✋ 📝
+      bubbles:
+      - {who: 🐣, side: left, text: '*취소 조건*까지 읽고 승인할게요!'}
+      caption: 확정
+
+  - file: p06-2-flow-restaurant.png
+    kicker: 06-2 · 진행 순서
+    layout: flow
+    title: "*식당·모임 장소 예약과 인원 조율* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "👥", title: 인원 확인, desc: "*누가 오는지*\n먼저 정리", color: amber, ex: "직접" }
+      - { icon: "🍽️", title: 후보 조사, desc: "*3곳*과\n단체석 여부", color: emerald, ex: "🟢" }
+      - { icon: "📞", title: 자리 문의, desc: "*확정 없이*\n가능 여부만", color: cyan, ex: "🟢~🟡" }
+      - { icon: "✋", title: 승인·기록, desc: "*취소 조건* 읽고\n승인", color: red, ex: "🟡" }
+
+  - file: p06-3-comic-telecom.png
+    kicker: 06-3 · 통신·AS 문의와 환불 요청
+    layout: comic
+    columns: 2
+    title: "*통신·AS 문의와 환불 요청* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📞 ⏳
+      bubbles:
+      - {who: 🐣, side: left, text: '고객센터는 *대기*가 너무 길어요.'}
+      caption: 고민
+    - color: cyan
+      scene: 👀 📋
+      bubbles:
+      - {who: 🦊, side: right, text: '*조건만 묻게* 하고 통화를 *지켜봐*.'}
+      caption: 문의
+    - color: red
+      scene: 🔐 ✋
+      bubbles:
+      - {who: 🦊, side: right, text: '*본인 확인*이 나오면 *네가 직접* 해.'}
+      caption: 직접
+    - color: emerald
+      scene: 🧾 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*접수번호*를 적어 둘게요!'}
+      caption: 기록
+
+  - file: p06-3-flow-telecom.png
+    kicker: 06-3 · 진행 순서
+    layout: flow
+    title: "*통신·AS 문의와 환불 요청* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "📝", title: 상황 적기, desc: "*궁금한 조건*만\n정리", color: amber, ex: "🟢" }
+      - { icon: "📞", title: 대신 문의, desc: "*실시간*으로\n지켜보기", color: cyan, ex: "🟢~🟡" }
+      - { icon: "🔐", title: 본인 확인, desc: "*직접* 이어받기", color: red, ex: "🔴" }
+      - { icon: "🧾", title: 확정·기록, desc: "*접수번호*\n메모", color: emerald, ex: "🟡" }
+
+  - file: p06-4-comic-order.png
+    kicker: 06-4 · 주문 문제 해결
+    layout: comic
+    columns: 2
+    title: "*주문 문제 해결* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 📦 ⏳
+      bubbles:
+      - {who: 🐣, side: left, text: '주문한 물건이 *일주일째* 안 와요.'}
+      caption: 문제
+    - color: cyan
+      scene: 🔎 🧾
+      bubbles:
+      - {who: 🦊, side: right, text: '*주문번호*만 주고 *상태부터* 확인해 봐.'}
+      caption: 조회
+    - color: red
+      scene: 🚫 💳
+      bubbles:
+      - {who: 🦊, side: right, text: '*카드 정보*는 주지 마. *취소*는 승인 뒤에.'}
+      caption: 주의
+    - color: emerald
+      scene: ✅ 📝
+      bubbles:
+      - {who: 🐣, side: left, text: '*환불 예정일*을 적어 둘게요!'}
+      caption: 기록
+
+  - file: p06-4-flow-order.png
+    kicker: 06-4 · 진행 순서
+    layout: flow
+    title: "*주문 문제 해결* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "🔎", title: 상태 조회, desc: "*주문번호*로\n배송 확인", color: emerald, ex: "🟢" }
+      - { icon: "📞", title: 사유 문의, desc: "판매자·\n고객센터", color: cyan, ex: "🟢~🟡" }
+      - { icon: "✋", title: 취소·환불 승인, desc: "*금액·수단*\n읽기", color: red, ex: "🟡" }
+      - { icon: "📝", title: 기록, desc: "*환불 예정일*\n메모", color: amber, ex: "끝난 뒤" }
+
+  - file: p06-5-comic-work-schedule.png
+    kicker: 06-5 · 거래처 일정 조율과 회의 잡기
+    layout: comic
+    columns: 2
+    title: "*거래처 일정 조율과 회의 잡기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🗓️ 🏢
+      bubbles:
+      - {who: 🐣, side: left, text: '거래처랑 *회의 시간*을 잡아야 해요.'}
+      caption: 상황
+    - color: cyan
+      scene: 🔍 📋
+      bubbles:
+      - {who: 🦊, side: right, text: '*내 일정에서 후보*만 뽑아 봐.'}
+      caption: 후보
+    - color: red
+      scene: 🏢 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '*회사 규정*부터 확인해. *자료*는 주지 마.'}
+      caption: 규정
+    - color: emerald
+      scene: 📨 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*메일은 제가 읽고* 보낼게요!'}
+      caption: 직접
+
+  - file: p06-5-flow-work-schedule.png
+    kicker: 06-5 · 진행 순서
+    layout: flow
+    title: "*거래처 일정 조율과 회의 잡기* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "📜", title: 회사 규정, desc: "*연결해도 되는지*\n먼저 확인", color: red, ex: "직접" }
+      - { icon: "🔍", title: 후보 정리, desc: "*내 일정*에서\n후보 3개", color: emerald, ex: "🟢" }
+      - { icon: "📨", title: 직접 발송, desc: "*초안*을 읽고\n내가 보냄", color: amber, ex: "🟡" }
+      - { icon: "🗓️", title: 일정 등록, desc: "*승인* 후\n캘린더에", color: cyan, ex: "🟡" }
+
+  - file: p06-6-comic-trip.png
+    kicker: 06-6 · 출장·여행 준비
+    layout: comic
+    columns: 2
+    title: "*출장·여행 준비* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🧳 🏨
+      bubbles:
+      - {who: 🐣, side: left, text: '부산 *출장*이에요. 비교할 게 많아요.'}
+      caption: 상황
+    - color: emerald
+      scene: 🔍 📊
+      bubbles:
+      - {who: 🦊, side: right, text: '*비교 조사*는 맡겨. *표*로 받아.'}
+      caption: 조사
+    - color: red
+      scene: 💳 ✋
+      bubbles:
+      - {who: 🦊, side: right, text: '*결제*와 *확정*은 *네 승인* 뒤에.'}
+      caption: 승인
+    - color: cyan
+      scene: 🧾 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*환불 기한*을 적어 둘게요.'}
+      caption: 기록
+
+  - file: p06-6-flow-trip.png
+    kicker: 06-6 · 진행 순서
+    layout: flow
+    title: "*출장·여행 준비* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "🔍", title: 후보 비교, desc: "*이동·숙소*\n각 3개", color: emerald, ex: "🟢" }
+      - { icon: "📋", title: 규정 확인, desc: "*환불 규정*\n원문 읽기", color: amber, ex: "🟢~🟡" }
+      - { icon: "✋", title: 건별 승인, desc: "*총액·날짜*\n읽고 승인", color: red, ex: "🟡" }
+      - { icon: "🧾", title: 기록, desc: "*확인 문자*와\n기한 메모", color: cyan, ex: "끝난 뒤" }
+
+  - file: p06-7-comic-quote.png
+    kicker: 06-7 · 견적·가격 문의 전화 여러 곳에 돌리기
+    layout: comic
+    columns: 2
+    title: "*견적·가격 문의 전화 여러 곳에 돌리기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 🚚 3️⃣
+      bubbles:
+      - {who: 🐣, side: left, text: '이삿짐 업체 *세 곳*에 물어야 해요.'}
+      caption: 상황
+    - color: cyan
+      scene: 📝 🟰
+      bubbles:
+      - {who: 🦊, side: right, text: '*같은 질문*으로 맞춰야 *비교*가 돼.'}
+      caption: 같은 질문
+    - color: red
+      scene: 🚫 ✍️
+      bubbles:
+      - {who: 🦊, side: right, text: '*계약·계약금*은 *네가 직접* 해.'}
+      caption: 직접
+    - color: emerald
+      scene: 📊 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*표*로 비교해서 *제가 정할게요*!'}
+      caption: 비교
+
+  - file: p06-7-flow-quote.png
+    kicker: 06-7 · 진행 순서
+    layout: flow
+    title: "*견적·가격 문의 전화 여러 곳에 돌리기* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "📝", title: 질문 맞추기, desc: "*같은 문장*으로\n통일", color: amber, ex: "직접" }
+      - { icon: "📞", title: 3곳 문의, desc: "*통화*를\n지켜보기", color: cyan, ex: "🟢~🟡" }
+      - { icon: "📊", title: 표 비교, desc: "*포함 항목*까지\n비교", color: emerald, ex: "🟢" }
+      - { icon: "✍️", title: 내가 결정, desc: "*계약*은\n직접", color: red, ex: "🔴" }
+
+  - file: p06-8-comic-family.png
+    kicker: 06-8 · 부모님·가족 대신 맡기기
+    layout: comic
+    columns: 2
+    title: "*부모님·가족 대신 맡기기* — 4컷"
+    subtitle: 🐣과 선배 🦊 (가상의 장면)
+    panels:
+    - color: amber
+      scene: 👵 🏥
+      bubbles:
+      - {who: 🐣, side: left, text: '부모님 *병원 예약*을 대신 잡아 드리고 싶어요.'}
+      caption: 상황
+    - color: cyan
+      scene: 🔍 🟢
+      bubbles:
+      - {who: 🦊, side: right, text: '*후보 조사*는 부모님 정보 *없이* 할 수 있어.'}
+      caption: 조사
+    - color: red
+      scene: 🤝 ⚠️
+      bubbles:
+      - {who: 🦊, side: right, text: '*이름·번호*를 쓰기 전에 *동의*부터 받아.'}
+      caption: 동의
+    - color: emerald
+      scene: 📞 ✅
+      bubbles:
+      - {who: 🐣, side: left, text: '*날짜*는 *부모님께 직접* 알려 드릴게요.'}
+      caption: 확인
+
+  - file: p06-8-flow-family.png
+    kicker: 06-8 · 진행 순서
+    layout: flow
+    title: "*부모님·가족 대신 맡기기* 진행 순서"
+    subtitle: 칸(🟢🟡🔴)은 01-2의 구분, 요청문은 가상의 예·저자 제안
+    steps:
+      - { icon: "🔍", title: 후보 조사, desc: "*타인 정보 없이*\n시작", color: emerald, ex: "🟢" }
+      - { icon: "🤝", title: 동의 받기, desc: "*이름·번호*를 쓰기 전", color: amber, ex: "직접" }
+      - { icon: "📞", title: 가능 여부 문의, desc: "*대리 예약*\n가능한지", color: cyan, ex: "🟢~🟡" }
+      - { icon: "✋", title: 승인, desc: "*날짜*를\n부모님과 확인", color: red, ex: "🟡" }
